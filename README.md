@@ -2,7 +2,7 @@ Guess the Place 🌍
 
 A browser guessing game where absurd clues lead you to a mystery location. Every wrong guess unlocks a new clue, and the fewer clues you need, the more points you earn.
 
-Play it: https://YOUR-USERNAME.github.io/guess-the-place/
+Play it: https://ZacharyCarr-ai.github.io/guess-the-place/
 
 No account or install needed. It runs in any modern browser, on desktop or phone.
 
