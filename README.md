@@ -1,4 +1,3 @@
-%md
 Guess the Place 🌍
 
 A browser guessing game where absurd clues lead you to a mystery location. Every wrong guess unlocks a new clue, and the fewer clues you need, the more points you earn.
